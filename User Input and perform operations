@@ -1,0 +1,43 @@
+USERINPUT PROGRAM:
+
+package SimpleCore.com;
+
+import java.util.Scanner;
+
+public class UserInputOperator {
+
+	public static void main(String[] args) {
+		Scanner sc =new Scanner(System.in);
+		System.out.println("Enter first number: ");
+		int a =sc.nextInt();
+		System.out.println("Enter Second number: ");
+		int b =sc.nextInt();
+		System.out.println("addition is : "+(a+b));
+		System.out.println("subraction is : "+(a-b));
+		System.out.println("multiplication is : "+(a*b));
+		System.out.println("division is : "+(a/b));
+		System.out.println("modulus is : "+(a%b));
+		sc.close();
+  }
+}
+
+OUTPUT:
+Enter first name: 10
+Enter second name: 20
+addition is 30
+subraction is -10
+multiplication is 200
+division is 0
+modulus is 10
+
+		
+		
+		
+		
+		
+		
+				
+		
+		
+		
+
